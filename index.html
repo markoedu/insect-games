@@ -72,20 +72,11 @@
     color: #777;
     margin: 0;
   }
-  .card.soon {
-    opacity: 0.6;
-    pointer-events: none;
-    position: relative;
-  }
-  .card.soon .badge {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    background: #e8b84b;
-    color: #fff;
-    font-size: 0.7rem;
-    padding: 2px 8px;
-    border-radius: 999px;
+  .video-card video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    background: #000;
   }
   footer {
     text-align: center;
@@ -134,19 +125,15 @@
     <p>靠近聲音變大聲,限時挖出躲藏的螻蛄！</p>
   </a>
 
-  <a class="card soon" href="#">
-    <span class="badge">即將推出</span>
-    <div class="emoji">🎵</div>
-    <h2>熊蟬的聲音</h2>
-    <p>(連結準備好後,把這張卡片的 href 換成連結網址)</p>
-  </a>
-
-  <a class="card soon" href="#">
-    <span class="badge">即將推出</span>
+  <div class="card video-card" id="bamboo">
     <div class="emoji">🎐</div>
     <h2>童玩・竹蟬的聲音</h2>
-    <p>(連結準備好後,把這張卡片的 href 換成連結網址)</p>
-  </a>
+    <p>猜猜看,聲音是從哪裡發出來的？</p>
+    <video controls playsinline preload="metadata">
+      <source src="bamboo-cicada.mp4#t=0.1" type="video/mp4">
+      您的瀏覽器無法播放這段影片。
+    </video>
+  </div>
 
 </div>
 
